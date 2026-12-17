@@ -1,0 +1,526 @@
+[23:42:25] [main/INFO]: Loading Minecraft 26.3 with Fabric Loader 0.20.1
+[23:42:25] [main/INFO]: Mappings not present!
+[23:42:25] [main/INFO]: Loading 130 mods:
+	- effortlessbuilding 4.3
+	- fabric-api 0.169.4+26.3
+	   |-- fabric-advancement-api-v1 1.0.4+12f409e25d
+	   |-- fabric-api-base 2.1.1+83db0abb5d
+	   |-- fabric-api-lookup-api-v1 2.0.27+3434d6d95d
+	   |-- fabric-biome-api-v1 20.2.4+423307765d
+	   |-- fabric-block-api-v1 3.1.3+12f409e25d
+	   |-- fabric-block-getter-api-v2 2.0.12+ac417a8a5d
+	   |-- fabric-command-api-v2 3.1.5+12f409e25d
+	   |-- fabric-content-registries-v0 15.0.11+842b7aa45d
+	   |-- fabric-convention-tags-v2 4.10.8+187b64905d
+	   |-- fabric-crash-report-info-v1 1.0.9+fcdff87f5d
+	   |-- fabric-creative-tab-api-v1 5.0.25+12f409e25d
+	   |-- fabric-data-attachment-api-v1 2.2.39+af2d4d095d
+	   |-- fabric-data-generation-api-v1 27.4.7+187b64905d
+	   |-- fabric-debug-api-v1 1.0.8+5af7744b5d
+	   |-- fabric-dimensions-v1 5.1.23+12f409e25d
+	   |-- fabric-entity-events-v1 6.0.7+12f409e25d
+	   |-- fabric-events-interaction-v0 5.3.14+12f409e25d
+	   |-- fabric-game-rule-api-v1 4.0.13+3434d6d95d
+	   |-- fabric-item-api-v1 14.8.4+12f409e25d
+	   |-- fabric-lifecycle-events-v1 4.1.12+12f409e25d
+	   |-- fabric-loot-api-v3 4.0.12+12f409e25d
+	   |-- fabric-menu-api-v1 2.0.35+ed66f0a35d
+	   |-- fabric-message-api-v1 7.1.3+12f409e25d
+	   |-- fabric-mod-protocol-api-v1 1.0.3+35b73b605d
+	   |-- fabric-networking-api-v1 6.4.5+4db312d15d
+	   |-- fabric-object-builder-api-v1 24.1.17+12f409e25d
+	   |-- fabric-particles-v1 5.0.32+12f409e25d
+	   |-- fabric-permission-api-v1 1.0.12+79ffa0b75d
+	   |-- fabric-recipe-api-v1 10.0.16+12f409e25d
+	   |-- fabric-registry-sync-v0 8.0.9+12f409e25d
+	   |-- fabric-rendering-fluids-v1 6.0.9+3434d6d95d
+	   |-- fabric-resource-conditions-api-v1 6.2.3+fd3b1d565d
+	   |-- fabric-resource-loader-v0 3.3.30+4fc5413f5d
+	   |-- fabric-resource-loader-v1 3.1.3+67333dbc5d
+	   |-- fabric-serialization-api-v1 2.0.10+bb0d41e65d
+	   |-- fabric-tag-api-v1 2.1.14+fcdff87f5d
+	   |-- fabric-transfer-api-v1 8.0.30+c8357e785d
+	   \-- fabric-transitive-access-wideners-v1 8.1.19+e2f63d3e5d
+	- fabric-language-kotlin 1.14.2+kotlin.2.4.21
+	   |-- org_jetbrains_kotlin_kotlin-reflect 2.4.21
+	   |-- org_jetbrains_kotlin_kotlin-stdlib 2.4.21
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk7 2.4.21
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk8 2.4.21
+	   |-- org_jetbrains_kotlinx_atomicfu-jvm 0.33.0
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm 1.11.0
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-jdk8 1.11.0
+	   |-- org_jetbrains_kotlinx_kotlinx-datetime-jvm 0.8.0
+	   |-- org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm 0.9.1
+	   |-- org_jetbrains_kotlinx_kotlinx-io-core-jvm 0.9.1
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm 1.11.0
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-core-jvm 1.11.0
+	   \-- org_jetbrains_kotlinx_kotlinx-serialization-json-jvm 1.11.0
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- geyser-fabric 2.12.2-SNAPSHOT
+	   |-- cloud 2.1.0
+	   |    |-- io_leangen_geantyref_geantyref 1.3.16
+	   |    |-- org_incendo_cloud-brigadier 2.0.1
+	   |    |-- org_incendo_cloud-core 2.1.0
+	   |    |-- org_incendo_cloud-minecraft-modded-common 2.1.0
+	   |    \-- org_incendo_cloud-services 2.1.0
+	   |-- com_google_code_findbugs_jsr305 3.0.2
+	   |-- com_google_errorprone_error_prone_annotations 2.41.0
+	   |-- com_google_j2objc_j2objc-annotations 1.3
+	   |-- com_nukkitx_natives 1.0.3
+	   |-- dev_opencollab_libdatachannel-java 0.24.6.0-20261201.112142-16
+	   |-- dev_opencollab_libdatachannel-java-arch-detect 0.24.6.0-20261201.112142-16
+	   |-- fabric-permissions-api-v0 0.7.0
+	   |-- io_airlift_aircompressor 2.0.3
+	   |-- io_netty_netty-codec-haproxy 4.2.20
+	   |-- net_jodah_expiringmap 0.5.10
+	   |-- net_kyori_adventure-api 5.2.0
+	   |-- net_kyori_adventure-key 5.2.0
+	   |-- net_kyori_adventure-text-serializer-commons 5.2.0
+	   |-- net_kyori_adventure-text-serializer-gson 5.2.0
+	   |-- net_kyori_adventure-text-serializer-json 5.2.0
+	   |-- net_kyori_adventure-text-serializer-legacy 5.2.0
+	   |-- net_kyori_adventure-text-serializer-plain 5.2.0
+	   |-- net_kyori_option 1.1.0
+	   |-- net_lenni0451_commons_gson 1.9.0
+	   |-- net_lenni0451_commons_httpclient 1.9.0
+	   |-- net_raphimc_minecraftauth 5.0.0
+	   |-- org_bitbucket_b_c_jose4j 0.9.6
+	   |-- org_bouncycastle_bcpkix-jdk18on 1.85
+	   |-- org_bouncycastle_bcprov-jdk18on 1.85.2
+	   |-- org_bouncycastle_bcutil-jdk18on 1.85
+	   |-- org_bstats_bstats-base 3.1.0
+	   |-- org_cloudburstmc_math_api 2.0
+	   |-- org_cloudburstmc_math_immutable 2.0
+	   |-- org_cloudburstmc_nbt 3.1.0
+	   |-- org_geysermc_api_base-api 1.0.3
+	   |-- org_geysermc_cumulus_cumulus 1.1.2
+	   |-- org_geysermc_event_events 1.1-SNAPSHOT
+	   |-- org_geysermc_mcprotocollib_text-serializer-nbt 0.2.1
+	   |-- org_java-websocket_java-websocket 1.5.1
+	   |-- org_jetbrains_annotations 24.0.0
+	   |-- org_jspecify_jspecify 1.0.0
+	   |-- org_lanternpowered_lmbda 2.0.0
+	   \-- org_yaml_snakeyaml 2.2
+	- java 25
+	- minecraft 26.3
+	- simplevoicegeyser 0.1.5
+	- veinminer 2.14.0
+	   |-- de_miraculixx_core 2.14.0
+	   |-- de_miraculixx_veinminer-common 2.14.0
+	   \-- fabric-permissions-api-v0 0.7.0
+	- viabackwards 5.13.0
+	- viafabric 0.4.22+203-26.x
+	   \-- viafabric-mc26-2 0.4.22+203-26.x
+	- viaversion 5.13.1-SNAPSHOT
+	- voicechat 2.6.28+26.3
+	   \-- voicechat_api 2.6.27
+	- voxy 0.2.20-beta
+	   |-- org_apache_commons_commons-pool2 2.12.0
+	   |-- org_lwjgl_lwjgl-lmdb 3.4.1
+	   |-- org_lwjgl_lwjgl-lmdb_natives-linux 3.4.1
+	   |-- org_lwjgl_lwjgl-lmdb_natives-windows 3.4.1
+	   |-- org_lwjgl_lwjgl-zstd 3.4.1
+	   |-- org_lwjgl_lwjgl-zstd_natives-linux 3.4.1
+	   |-- org_lwjgl_lwjgl-zstd_natives-windows 3.4.1
+	   |-- org_lz4_lz4-java 1.8.0
+	   |-- org_rocksdb_rocksdbjni 10.2.1
+	   |-- org_tukaani_xz 1.10
+	   |-- redis_clients_jedis 5.1.0
+	   \-- sodiumprovider 0.9.3-beta.1
+	- voxyworldgenv3 3.0.0
+	- xaerominimap 26.6.2
+	   \-- xaerolib 1.8.5
+	- xaeroworldmap 1.47.2
+	   \-- xaerolib 1.8.5
+[23:42:25] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/muhammad/.var/app/io.github.sugarycandybar.Hosty/data/hosty/servers/b324ad0e-6bde-4cb2-ae83-09fb1e6a244d/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[23:42:25] [main/WARN]: Reference map 'effortlessbuilding.refmap.json' for effortlessbuilding.mixins.json could not be read. If this is a development environment you can ignore this message
+[23:42:25] [main/WARN]: Reference map 'effortlessbuilding.refmap.json' for effortlessbuilding.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[23:42:25] [main/WARN]: Reference map 'xaerolib.refmap.json' for xaerolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[23:42:25] [main/WARN]: Reference map 'xaeroworldmap.refmap.json' for xaeroworldmap.mixins.json could not be read. If this is a development environment you can ignore this message
+[23:42:25] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[23:42:29] [main/INFO]: Hello Fabric world!
+[23:42:29] [main/INFO]: Loading extensions...
+[23:42:29] [main/INFO]: Loaded 0 extension(s)
+[23:42:29] [main/INFO]: [SVG] Initializing Fabric platform...
+[23:42:30] [main/WARN]: [Perms] LuckPerms not found, using fallback.
+[23:42:30] [main/INFO]: [SVG] Fabric bootstrap complete.
+[23:42:30] [main/INFO]: Veinminer Version: 2.14.0 (fabric)
+[23:42:30] [DefaultDispatcher-worker-2/WARN]: veinminer is outdated (26.3). Installed: 2.14.0 -> Latest: 2.14.1
+[23:42:30] [main/INFO]: Loading translations...
+[23:42:30] [main/INFO]: Registering protocols...
+[23:42:30] [main/INFO]: ViaVersion detected server version: 26.3 (777)
+[23:42:30] [ViaFabric-2/INFO]: Finished mapping loading, shutting down loader executor.
+[23:42:30] [main/INFO]: [voicechat] Compatibility version 20
+[23:42:30] [ForkJoinPool.commonPool-worker-1/INFO]: You are running the latest version of SimpleVoice-Geyser (0.1.5+b0585f4)!
+[23:42:30] [main/INFO]: [voicechat] Loading plugins
+[23:42:30] [main/INFO]: client.vctimeout is currently documented but inactive in this dev build.
+[23:42:30] [main/WARN]: Audio legacy fallback is enabled. This is recommended during svg-v2 transition only.
+[23:42:30] [main/INFO]: Idle timeout: 2.0 minutes.
+[23:42:30] [main/INFO]: Started on: HTTP/1.1 0.0.0.0:8080
+[23:42:30] [ViaFabric-0/INFO]: You are running a development version of the plugin, please report any bugs to GitHub.
+[23:42:30] [main/INFO]: Loaded Override web files from /home/muhammad/.var/app/io.github.sugarycandybar.Hosty/data/hosty/servers/b324ad0e-6bde-4cb2-ae83-09fb1e6a244d/./config/SimpleVoice-Geyser/web
+[23:42:30] [main/INFO]: jetty-11.0.25; built: 2025-03-13T00:15:57.301Z; git: a2e9fae3ad8320f2a713d4fa29bba356a99d1295; jvm 25.0.5+8-LTS
+[23:42:30] [main/INFO]: Started i.g.t.s.s.j.s.ServletContextHandler@d59b40f{/,null,AVAILABLE}
+[23:42:30] [main/INFO]: Started ServerConnector@49d45f32{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+[23:42:30] [main/INFO]: Started Server@7f90725b{STARTING}[11.0.25,sto=0] @6147ms
+[23:42:30] [main/INFO]: Jetty server started on port: 8080
+[23:42:30] [main/WARN]: Geyser is not installed. Skipping Bedrock events.
+[23:42:30] [main/INFO]: [voicechat] Loaded 1 plugin(s)
+[23:42:30] [main/INFO]: [voicechat] Initializing plugins
+[23:42:30] [main/INFO]: [VCBridge] VoiceChat API initialized
+[23:42:30] [main/INFO]: [voicechat] Initialized 1 plugin(s)
+[23:42:30] [main/INFO]: [voicechat] Registering events for 'SimpleVoice-Geyser'
+[23:42:30] [main/WARN]: [VCBridge] Registering events...
+[23:42:30] [main/INFO]: [voicechat] Successfully registered ViaVersion mappings
+[23:42:30] [main/INFO]: [me.cx.vy.cn.cg.Serialization]: Registered Config as RocksDB for config type StorageConfig
+[23:42:30] [main/INFO]: [me.cx.vy.cn.cg.Serialization]: Registered Config as Redis for config type StorageConfig
+[23:42:30] [main/INFO]: [me.cx.vy.cn.cg.Serialization]: Registered Config as ReadonlyCachingLayer for config type StorageConfig
+[23:42:30] [main/INFO]: [me.cx.vy.cn.cg.Serialization]: Registered Config2 as AutoFragmentationAdaptor for config type StorageConfig
+[23:42:30] [main/INFO]: [me.cx.vy.cn.cg.Serialization]: Registered Config as FragmentationAdaptor for config type StorageConfig
+[23:42:30] [main/INFO]: [me.cx.vy.cn.cg.Serialization]: Registered ConditionalStorageBackendConfig as ConditionalConfig for config type StorageConfig
+[23:42:30] [main/INFO]: [me.cx.vy.cn.cg.Serialization]: Registered Config as CompressionAdaptor for config type StorageConfig
+[23:42:30] [main/INFO]: [me.cx.vy.cn.cg.Serialization]: Registered BasicPathInsertionConfig as BasicPathConfig for config type StorageConfig
+[23:42:30] [main/INFO]: [me.cx.vy.cn.cg.Serialization]: Registered Config as LMDB for config type StorageConfig
+[23:42:30] [main/INFO]: [me.cx.vy.cn.cg.Serialization]: Registered Config as Memory for config type StorageConfig
+[23:42:30] [main/INFO]: [me.cx.vy.cn.cg.Serialization]: Registered Config as Serializer for config type SectionStorageConfig
+[23:42:30] [main/INFO]: [me.cx.vy.cn.cg.Serialization]: Registered Config as ZSTD for config type CompressorConfig
+[23:42:30] [main/INFO]: [me.cx.vy.cn.cg.Serialization]: Registered Config as LZ4 for config type CompressorConfig
+[23:42:30] [main/INFO]: [me.cx.vy.cn.cg.Serialization]: Registered 13 config types
+[23:42:30] [main/INFO]: voxygen starting
+[23:42:30] [main/INFO]: Registering common data for channel xaerolib:main!
+[23:42:30] [main/INFO]: Loading primary common config for channel xaerolib:main!
+[23:42:30] [main/INFO]: Loading server config profiles for channel xaerolib:main!
+[23:42:30] [main/INFO]: Loading XaeroLib common 1/2!
+[23:42:30] [main/INFO]: Loading XaeroLib server 1/2!
+[23:42:30] [main/INFO]: Registering common data for channel xaerominimap:main!
+[23:42:30] [main/INFO]: Loading primary common config for channel xaerominimap:main!
+[23:42:30] [main/INFO]: Loading server config profiles for channel xaerominimap:main!
+[23:42:30] [main/INFO]: Loading Xaero's Minimap - Stage 1/2 (Server)
+[23:42:30] [main/INFO]: Registering common data for channel xaeroworldmap:main!
+[23:42:30] [main/INFO]: Loading primary common config for channel xaeroworldmap:main!
+[23:42:30] [main/INFO]: Loading server config profiles for channel xaeroworldmap:main!
+[23:42:30] [main/INFO]: Loading Xaero's World Map - Stage 1/2 (Server)
+[23:42:30] [main/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[23:42:31] [Worker-Main-10/INFO]: Loaded 1866 advancements
+[23:42:31] [main/INFO]: Applied 0 biome modifications to 0 of 67 new biomes in 930.4 μs
+[23:42:31] [Server thread/WARN]: No player list available!
+[23:42:31] [Server thread/INFO]: Loading XaeroLib common 2/2!
+[23:42:31] [Server thread/INFO]: Loading XaeroLib server 2/2!
+[23:42:31] [Server thread/INFO]: Starting minecraft server version 26.3
+[23:42:31] [Server thread/INFO]: Loading properties
+[23:42:31] [Server thread/INFO]: Default game type: SURVIVAL
+[23:42:31] [Server thread/INFO]: Generating keypair
+[23:42:31] [Server thread/INFO]: Starting Minecraft server on *:25565
+[23:42:31] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[23:42:31] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[23:42:31] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[23:42:31] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[23:42:31] [Server thread/INFO]: Preparing level "world"
+[23:42:32] [Server thread/INFO]: Loading 0 persistent chunks...
+[23:42:32] [Server thread/INFO]: Preparing spawn area: 100%
+[23:42:32] [Server thread/INFO]: Time elapsed: 71 ms
+[23:42:32] [Server thread/INFO]: Done (0.277s)! For help, type "help"
+[23:42:32] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[23:42:32] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[23:42:32] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[23:42:33] [Server thread/INFO]: ******************************************
+[23:42:33] [Server thread/INFO]: 
+[23:42:33] [Server thread/INFO]: Loading Geyser version 2.12.2-b1333 (git-master-52e8a8a)
+[23:42:33] [Server thread/INFO]: 
+[23:42:33] [Server thread/INFO]: ******************************************
+[23:42:33] [Server thread/INFO]: Registered 199 custom block overrides.
+[23:42:33] [Server thread/INFO]: Registered 2 custom block item overrides.
+[23:42:33] [Server thread/INFO]: Registered 7 custom blocks.
+[23:42:34] [Server thread/INFO]: Registered 1 custom items
+[23:42:35] [Server thread/INFO]: Done (1.684s)! Run /geyser help for help!
+[23:42:35] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
+[23:42:35] [Server thread/INFO]: [VCBridge] Voice chat server started: de.maxhenkel.voicechat.plugins.impl.VoicechatServerApiImpl@14b6b631
+[23:42:35] [Server thread/INFO]: server started
+[23:42:35] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at 0.0.0.0:24454
+[23:42:35] [Server thread/INFO]: pipeline engine started with 10 threads, tile size 16
+[23:42:35] [Server thread/INFO]: using the pipeline engine
+[23:42:35] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2887ms or 57 ticks behind
+[23:42:35] [Server thread/INFO]: Loading Xaero's Minimap - Stage 2/2 (Server)
+[23:42:35] [Server thread/INFO]: Loading Xaero's World Map - Stage 2/2 (Server)
+[23:42:35] [ForkJoinPool.commonPool-worker-7/WARN]: Only private/shared or local addresses are advertised. Clients need LAN, VPN or routed connectivity to these endpoints. External signaling providers may advertise them; Warden does not relay game traffic.
+[23:42:35] [nethernet-provider/ERROR]: Could not register with the external signaling service
+java.io.IOException: Unsupported provider authorization
+	at knot//org.geysermc.geyser.shaded.org.cloudburstmc.netty.signaling.ProviderClient.validateDiscovery(ProviderClient.java:870)
+	at knot//org.geysermc.geyser.shaded.org.cloudburstmc.netty.signaling.ProviderClient.discover(ProviderClient.java:743)
+	at knot//org.geysermc.geyser.shaded.org.cloudburstmc.netty.signaling.ProviderClient.startOnce(ProviderClient.java:731)
+	at knot//org.geysermc.geyser.shaded.org.cloudburstmc.netty.signaling.ProviderClient.attemptStart(ProviderClient.java:698)
+	at knot//org.geysermc.geyser.shaded.org.cloudburstmc.netty.signaling.ProviderClient.lambda$start$2(ProviderClient.java:687)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+[23:43:35] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[23:47:14] [Server thread/INFO]: tuikhankirpola[/127.0.0.1:44104] logged in with entity id 98 at (1724.9701173428045, 120.16610926093821, -508.09043465108687)
+[23:47:14] [Server thread/INFO]: System chat: tuikhankirpola joined the game
+[23:47:15] [Server thread/INFO]: [voicechat] Received secret request of tuikhankirpola (20)
+[23:47:15] [Server thread/INFO]: [voicechat] Sent secret to tuikhankirpola
+[23:47:16] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 25afc35b-6872-3c2f-84da-3019b301770a
+[23:47:17] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 25afc35b-6872-3c2f-84da-3019b301770a
+[23:47:17] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player tuikhankirpola (25afc35b-6872-3c2f-84da-3019b301770a) successfully connected to voice chat
+[23:47:19] [Server thread/INFO]: tuikhankirpola lost connection: Disconnected
+[23:47:19] [Server thread/INFO]: System chat: tuikhankirpola left the game
+[23:47:19] [Server thread/INFO]: [voicechat] Disconnecting client tuikhankirpola
+[23:48:07] [Server thread/INFO]: tuikhankirpola[/127.0.0.1:35544] logged in with entity id 352 at (1724.9701173428045, 119.0, -508.09043465108687)
+[23:48:07] [Server thread/INFO]: System chat: tuikhankirpola joined the game
+[23:48:08] [Server thread/INFO]: [voicechat] Received secret request of tuikhankirpola (20)
+[23:48:08] [Server thread/INFO]: [voicechat] Sent secret to tuikhankirpola
+[23:48:08] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 25afc35b-6872-3c2f-84da-3019b301770a
+[23:48:09] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 25afc35b-6872-3c2f-84da-3019b301770a
+[23:48:09] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player tuikhankirpola (25afc35b-6872-3c2f-84da-3019b301770a) successfully connected to voice chat
+[23:48:41] [Server thread/INFO]: Player tuikhankirpola standing on air - force-sending blocks below
+[23:48:51] [Server thread/INFO]: Player tuikhankirpola standing on air - force-sending blocks below
+[23:49:02] [Server thread/INFO]: Player tuikhankirpola standing on air - force-sending blocks below
+[23:49:45] [Server thread/INFO]: Player tuikhankirpola standing on air - force-sending blocks below
+[23:50:37] [Server thread/INFO]: Player tuikhankirpola standing on air - force-sending blocks below
+[23:51:22] [Server thread/INFO]: Player tuikhankirpola standing on air - force-sending blocks below
+[23:53:06] [Server thread/INFO]: Player tuikhankirpola standing on air - force-sending blocks below
+[23:53:26] [voxygen-worker-4/WARN]: chunk 141,88 failed: java.util.ConcurrentModificationException
+[23:53:26] [voxygen-worker-5/WARN]: chunk 144,93 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-9/WARN]: chunk 145,93 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-1/WARN]: chunk 148,93 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-8/WARN]: chunk 146,93 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-2/WARN]: chunk 141,93 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-6/WARN]: chunk 142,93 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-0/WARN]: chunk 141,94 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-4/WARN]: chunk 147,93 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-7/WARN]: chunk 149,93 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-3/WARN]: chunk 143,93 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-5/WARN]: chunk 142,94 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-3/WARN]: chunk 142,95 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-9/WARN]: chunk 143,94 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-0/WARN]: chunk 148,94 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-7/WARN]: chunk 141,95 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-8/WARN]: chunk 145,94 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-2/WARN]: chunk 146,94 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-4/WARN]: chunk 149,94 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-6/WARN]: chunk 147,94 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-1/WARN]: chunk 144,94 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-7/WARN]: chunk 147,95 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-0/WARN]: chunk 146,95 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-3/WARN]: chunk 144,95 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-8/WARN]: chunk 148,95 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-9/WARN]: chunk 145,95 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-5/WARN]: chunk 143,95 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-1/WARN]: chunk 143,96 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-4/WARN]: chunk 141,96 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-6/WARN]: chunk 142,96 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-2/WARN]: chunk 149,95 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-9/WARN]: chunk 148,96 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-0/WARN]: chunk 145,96 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-5/WARN]: chunk 149,96 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-8/WARN]: chunk 147,96 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-3/WARN]: chunk 146,96 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-7/WARN]: chunk 144,96 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:26] [voxygen-worker-6/WARN]: chunk 150,94 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-0/WARN]: chunk 153,94 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-2/WARN]: chunk 151,94 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-0/WARN]: chunk 150,95 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-4/WARN]: chunk 154,94 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-8/WARN]: chunk 157,94 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-3/WARN]: chunk 152,94 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-5/WARN]: chunk 156,94 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-9/WARN]: chunk 155,94 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-1/WARN]: chunk 152,95 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-2/WARN]: chunk 151,95 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-7/WARN]: chunk 156,95 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-4/WARN]: chunk 155,95 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-0/WARN]: chunk 153,95 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-6/WARN]: chunk 154,95 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-8/WARN]: chunk 157,95 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-1/WARN]: chunk 150,96 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-9/WARN]: chunk 153,96 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-2/WARN]: chunk 151,96 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-4/WARN]: chunk 154,96 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-0/WARN]: chunk 155,96 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-5/WARN]: chunk 157,96 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-7/WARN]: chunk 152,96 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-8/WARN]: chunk 145,97 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-2/WARN]: chunk 142,97 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-3/WARN]: chunk 143,97 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-1/WARN]: chunk 144,97 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-6/WARN]: chunk 156,96 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-0/WARN]: chunk 148,97 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-9/WARN]: chunk 146,97 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-4/WARN]: chunk 147,97 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-7/WARN]: chunk 150,97 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-5/WARN]: chunk 149,97 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:27] [voxygen-worker-8/WARN]: chunk 151,97 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-1/WARN]: chunk 154,97 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-6/WARN]: chunk 155,97 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-3/WARN]: chunk 153,97 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-0/WARN]: chunk 156,97 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-2/WARN]: chunk 152,97 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-9/WARN]: chunk 157,97 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-7/WARN]: chunk 144,98 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-1/WARN]: chunk 146,98 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-8/WARN]: chunk 143,98 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-5/WARN]: chunk 142,98 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-9/WARN]: chunk 151,98 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-4/WARN]: chunk 145,98 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-6/WARN]: chunk 147,98 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-3/WARN]: chunk 148,98 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-2/WARN]: chunk 150,98 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-0/WARN]: chunk 149,98 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-7/WARN]: chunk 152,98 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-8/WARN]: chunk 154,98 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-5/WARN]: chunk 155,98 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-1/WARN]: chunk 153,98 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-4/WARN]: chunk 157,98 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-9/WARN]: chunk 156,98 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-7/WARN]: chunk 142,99 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-0/WARN]: chunk 145,99 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-3/WARN]: chunk 143,99 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-4/WARN]: chunk 150,99 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-9/WARN]: chunk 151,99 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-1/WARN]: chunk 149,99 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-6/WARN]: chunk 144,99 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-5/WARN]: chunk 148,99 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-8/WARN]: chunk 147,99 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-2/WARN]: chunk 146,99 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-7/WARN]: chunk 152,99 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-3/WARN]: chunk 154,99 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-0/WARN]: chunk 153,99 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-9/WARN]: chunk 155,99 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-6/WARN]: chunk 142,100 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-4/WARN]: chunk 156,99 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-1/WARN]: chunk 157,99 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-5/WARN]: chunk 143,100 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-2/WARN]: chunk 145,100 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-8/WARN]: chunk 144,100 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-7/WARN]: chunk 146,100 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-3/WARN]: chunk 147,100 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-0/WARN]: chunk 148,100 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-1/WARN]: chunk 152,100 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-9/WARN]: chunk 149,100 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-6/WARN]: chunk 150,100 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-4/WARN]: chunk 151,100 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-7/WARN]: chunk 156,100 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-2/WARN]: chunk 154,100 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-5/WARN]: chunk 153,100 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-8/WARN]: chunk 155,100 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-3/WARN]: chunk 157,100 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-4/WARN]: chunk 143,101 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-6/WARN]: chunk 142,101 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-0/WARN]: chunk 144,101 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-9/WARN]: chunk 146,101 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-8/WARN]: chunk 150,101 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-7/WARN]: chunk 147,101 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-2/WARN]: chunk 148,101 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-1/WARN]: chunk 145,101 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-5/WARN]: chunk 149,101 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-3/WARN]: chunk 151,101 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-6/WARN]: chunk 153,101 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-4/WARN]: chunk 152,101 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-9/WARN]: chunk 155,101 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-8/WARN]: chunk 156,101 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-0/WARN]: chunk 154,101 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-7/WARN]: chunk 157,101 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-3/WARN]: chunk 142,102 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-9/WARN]: chunk 148,102 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-6/WARN]: chunk 146,102 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-4/WARN]: chunk 147,102 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-2/WARN]: chunk 145,102 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:28] [voxygen-worker-5/WARN]: chunk 143,102 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-1/WARN]: chunk 144,102 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-8/WARN]: chunk 149,102 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-0/WARN]: chunk 150,102 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-3/WARN]: chunk 152,102 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-7/WARN]: chunk 151,102 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-2/WARN]: chunk 156,102 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-9/WARN]: chunk 153,102 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-6/WARN]: chunk 154,102 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-5/WARN]: chunk 157,102 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-4/WARN]: chunk 155,102 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-8/WARN]: chunk 143,103 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-0/WARN]: chunk 142,103 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-3/WARN]: chunk 145,103 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-1/WARN]: chunk 144,103 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-9/WARN]: chunk 148,103 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-5/WARN]: chunk 150,103 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-7/WARN]: chunk 146,103 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-2/WARN]: chunk 147,103 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-4/WARN]: chunk 151,103 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-6/WARN]: chunk 149,103 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-0/WARN]: chunk 153,103 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-1/WARN]: chunk 155,103 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-3/WARN]: chunk 154,103 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-8/WARN]: chunk 152,103 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-5/WARN]: chunk 157,103 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-9/WARN]: chunk 156,103 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-2/WARN]: chunk 143,104 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-4/WARN]: chunk 144,104 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-6/WARN]: chunk 142,104 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-3/WARN]: chunk 149,104 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-7/WARN]: chunk 145,104 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-0/WARN]: chunk 146,104 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-8/WARN]: chunk 148,104 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-1/WARN]: chunk 147,104 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-5/WARN]: chunk 150,104 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-9/WARN]: chunk 151,104 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-4/WARN]: chunk 153,104 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-2/WARN]: chunk 152,104 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-6/WARN]: chunk 154,104 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-3/WARN]: chunk 155,104 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-7/WARN]: chunk 156,104 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:29] [voxygen-worker-0/WARN]: chunk 157,104 failed: java.util.concurrent.CompletionException: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-3/WARN]: chunk 147,106 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-8/WARN]: chunk 144,106 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-6/WARN]: chunk 145,106 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-2/WARN]: chunk 148,106 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-7/WARN]: chunk 149,106 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-1/WARN]: chunk 146,106 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-4/WARN]: chunk 143,106 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-0/WARN]: chunk 144,107 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-2/WARN]: chunk 147,107 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-6/WARN]: chunk 150,107 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-3/WARN]: chunk 148,107 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-5/WARN]: chunk 145,107 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-8/WARN]: chunk 151,107 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-1/WARN]: chunk 149,107 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-6/WARN]: chunk 146,107 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-9/WARN]: chunk 143,107 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:30] [voxygen-worker-0/WARN]: chunk 152,107 failed: net.minecraft.ReportedException: Exception generating new chunk
+[23:53:51] [Server thread/INFO]: Player tuikhankirpola standing on air - force-sending blocks below
+[23:53:55] [Server thread/INFO]: tuikhankirpola lost connection: Disconnected
+[23:53:55] [Server thread/INFO]: System chat: tuikhankirpola left the game
+[23:53:55] [Server thread/INFO]: [voicechat] Disconnecting client tuikhankirpola
+[23:54:53] [Server thread/INFO]: tuikhankirpola[/127.0.0.1:43966] logged in with entity id 1717 at (1753.6382779602498, 119.0, -494.8688053869768)
+[23:54:53] [Server thread/INFO]: System chat: tuikhankirpola joined the game
+[23:54:54] [Server thread/INFO]: [voicechat] Received secret request of tuikhankirpola (20)
+[23:54:54] [Server thread/INFO]: [voicechat] Sent secret to tuikhankirpola
+[23:54:54] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 25afc35b-6872-3c2f-84da-3019b301770a
+[23:54:55] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 25afc35b-6872-3c2f-84da-3019b301770a
+[23:54:55] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player tuikhankirpola (25afc35b-6872-3c2f-84da-3019b301770a) successfully connected to voice chat
+[23:55:51] [Server thread/INFO]: Player tuikhankirpola standing on air - force-sending blocks below
+[23:56:17] [Server thread/INFO]: Player tuikhankirpola standing on air - force-sending blocks below
+[23:58:08] [Server thread/INFO]: Player tuikhankirpola standing on air - force-sending blocks below
+[23:58:15] [Server thread/INFO]: tuikhankirpola lost connection: Disconnected
+[23:58:15] [Server thread/INFO]: System chat: tuikhankirpola left the game
+[23:58:15] [Server thread/INFO]: [voicechat] Disconnecting client tuikhankirpola
+[23:59:15] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[23:59:48] [Server thread/INFO]: System chat: Stopping the server
+[23:59:48] [Server thread/INFO]: ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
+[23:59:48] [Server thread/INFO]: Shutting down Geyser.
+[23:59:48] [Server thread/INFO]: Geyser shutdown successfully.
+[23:59:50] [Server thread/INFO]: [SVG] Closing Jetty Server and stopping.
+[23:59:50] [Server thread/INFO]: [ConnectionManager] Disconnected all clients
+[23:59:50] [Server thread/INFO]: Stopped Server@7f90725b{STOPPING}[11.0.25,sto=0]
+[23:59:50] [Server thread/INFO]: Stopped ServerConnector@49d45f32{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+[23:59:50] [Server thread/INFO]: Stopped i.g.t.s.s.j.s.ServletContextHandler@d59b40f{/,null,STOPPED}
+[23:59:50] [Server thread/INFO]: Jetty server stopped.
+[23:59:50] [Server thread/INFO]: pipeline engine stopped
+[23:59:50] [Server thread/INFO]: Stopping server
+[23:59:50] [Server thread/INFO]: Saving players
+[23:59:50] [Server thread/INFO]: Saving worlds
+[23:59:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[23:59:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[23:59:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[23:59:51] [Server Shutdown Thread/INFO]: ViaVersion has been disabled; uninjected the platform and shut down the scheduler.

@@ -1,0 +1,38 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:acacia_sapling": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:acacia_sapling": 1,
+      "minecraft:wheat_seeds": 4
+    },
+    "minecraft:killed": {
+      "minecraft:salmon": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1022,
+      "minecraft:walk_one_cm": 509,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 1,
+      "minecraft:walk_under_water_one_cm": 2414,
+      "minecraft:damage_taken": 150,
+      "minecraft:play_time": 1022,
+      "minecraft:damage_dealt": 30,
+      "minecraft:jump": 45,
+      "minecraft:time_since_death": 1022,
+      "minecraft:sprint_one_cm": 2188,
+      "minecraft:fall_one_cm": 3150,
+      "minecraft:swim_one_cm": 2591,
+      "minecraft:total_world_time": 1022,
+      "minecraft:fly_one_cm": 13345,
+      "minecraft:walk_on_water_one_cm": 683,
+      "minecraft:sneak_time": 201
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 22,
+      "minecraft:tall_grass": 4
+    }
+  },
+  "DataVersion": 5023
+}

@@ -1,0 +1,58 @@
+{
+  "config-info": "This file is used to configure Simple Voice Geyser. For more information, see the wiki: https://theodoremeyer.github.io/projects/simplevoicegeyser/",
+  "client": {
+    "vctimeout": 30,
+    "idletimeout": 2,
+    "requireBedrock": false,
+    "useEmoteForSVG": true,
+    "web-chat-enabled": true,
+    "allowedTypes": {
+      "isBlackList": true,
+      "list": []
+    },
+    "join-message": {
+      "enabled": true,
+      "text": [
+        "This Server Uses SimpleVoice-Geyser.",
+        "To set it up, run /svg pswd [password],",
+        "Then join Via the server\u0027s SVG website."
+      ]
+    }
+  },
+  "server": {
+    "group": {
+      "default": {
+        "enabled": true,
+        "password": "1a2b",
+        "force-on-web-join": false
+      }
+    },
+    "port": 8080,
+    "bind-address": "0.0.0.0",
+    "context-path": "/",
+    "security": {
+      "auth-fail-duration": 3,
+      "auth-lock-duration": 8,
+      "max-auth-failures": 5
+    },
+    "audio": {
+      "transport-mode": "svg-v2",
+      "allow-legacy-fallback": true,
+      "mic": {
+        "allowLegacy": true
+      }
+    }
+  },
+  "proxy": {
+    "enabled": false,
+    "control-url": "",
+    "shared-secret": "",
+    "verify-ssl": true,
+    "token-ttl-seconds": 120
+  },
+  "debug": false,
+  "updatechecker": {
+    "enable": true
+  },
+  "config-version": "0.1.5"
+}

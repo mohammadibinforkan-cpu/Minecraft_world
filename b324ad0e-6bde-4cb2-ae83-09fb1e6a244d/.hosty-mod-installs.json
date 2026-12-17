@@ -1,0 +1,94 @@
+{
+  "mods": {
+    "P7dR8mSH": {
+      "title": "Fabric API",
+      "version_id": "wlxCP3za",
+      "version_number": "0.169.4+26.3",
+      "filename": "fabric-api-0.169.4+26.3.jar"
+    },
+    "DYtfQEYj": {
+      "title": "Effortless Building",
+      "version_id": "R8eAP63A",
+      "version_number": "4.3",
+      "filename": "effortlessbuilding-fabric-26.3-4.3.jar"
+    },
+    "xT0lnNE9": {
+      "title": "Voxygen",
+      "version_id": "FZLopf8z",
+      "version_number": "3.0.0",
+      "filename": "voxygen-26.3-3.0.0.jar"
+    },
+    "9eGKb6K1": {
+      "title": "Simple Voice Chat",
+      "version_id": "6mgv79ZZ",
+      "version_number": "fabric-2.6.28+26.3",
+      "filename": "voicechat-fabric-2.6.28+26.3.jar"
+    },
+    "GJLuArlK": {
+      "title": "SimpleVoice-Geyser",
+      "version_id": "k3UtTC5v",
+      "version_number": "0.1.5",
+      "filename": "Svg-Fabric-0.1.5.jar"
+    },
+    "YlKdE5VK": {
+      "title": "ViaFabric",
+      "version_id": "wNLPnJK1",
+      "version_number": "0.4.22+203-26.x",
+      "filename": "ViaFabric-0.4.22+203-26.x.jar"
+    },
+    "1bokaNcj": {
+      "title": "Xaero's Minimap",
+      "version_id": "nlWMQvIZ",
+      "version_number": "fabric-26.3-26.6.3",
+      "filename": "xaerominimap-fabric-26.3-26.6.3.jar"
+    },
+    "NcUtCpym": {
+      "title": "Xaero's World Map",
+      "version_id": "WcnIWnOg",
+      "version_number": "fabric-26.3-1.47.3",
+      "filename": "xaeroworldmap-fabric-26.3-1.47.3.jar"
+    },
+    "fxxUqruK": {
+      "title": "voxy",
+      "version_id": "5tsTC1sY",
+      "version_number": "0.2.21-beta",
+      "filename": "voxy-0.2.21-beta.jar"
+    },
+    "AANobbMI": {
+      "title": "Sodium",
+      "version_id": "WpLMZKBh",
+      "version_number": "mc26.3-0.9.4-fabric",
+      "filename": "sodium-fabric-0.9.4+mc26.3.jar"
+    },
+    "Ha28R6CL": {
+      "title": "Fabric Language Kotlin",
+      "version_id": "5gm6MHc3",
+      "version_number": "1.14.4+kotlin.2.5.0",
+      "filename": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar"
+    },
+    "OhduvhIc": {
+      "title": "VeinMiner",
+      "version_id": "drjxSKGX",
+      "version_number": "2.14.1",
+      "filename": "veinminer-fabric-2.14.1.jar"
+    },
+    "wKkoqHrH": {
+      "title": "Geyser",
+      "version_id": "raIORvrZ",
+      "version_number": "2.12.2-b1342",
+      "filename": "Geyser-Fabric-2.12.2-b1342.jar"
+    },
+    "P1OZGk5p": {
+      "title": "ViaVersion",
+      "version_id": "XHMZp9nz",
+      "version_number": "5.13.2",
+      "filename": "ViaVersion-5.13.2.jar"
+    },
+    "NpvuJQoq": {
+      "title": "ViaBackwards",
+      "version_id": "nNseUa6j",
+      "version_number": "5.13.2",
+      "filename": "ViaBackwards-5.13.2.jar"
+    }
+  }
+}
