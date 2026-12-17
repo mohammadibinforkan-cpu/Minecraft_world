@@ -1,0 +1,6 @@
+*.jar
+cache/
+libraries/
+versions/
+logs/
+crash-reports/
